@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-shopping-butler-community",
+  "version": "0.3.3",
+  "description": "消费者立场的私人购物助手。支持召唤自检、可选个人档案、商品研究、换新判断及按需洗护专家。无需额外付费服务。",
+  "author": {
+    "name": "LabMem"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AI 私人买手 · 开源实验版",
+        "shortDescription": "懂你、懂商品，不为成交而推荐",
+        "longDescription": "消费者立场的私人购物助手。支持召唤自检、可选个人档案、商品研究、换新判断及按需洗护专家。无需额外付费服务。",
+        "developerName": "LabMem",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "召唤私人买手"
+      }
+    }
+  }
+}

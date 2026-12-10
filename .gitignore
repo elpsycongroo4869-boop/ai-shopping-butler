@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+private/
+userdata/
+*.xlsx
+!/templates/consumption-profile-template.xlsx
+.DS_Store
+
+# Common local credentials (all directory levels; case variants).
+[Cc][Rr][Ee][Dd][Ee][Nn][Tt][Ii][Aa][Ll][Ss].[Jj][Ss][Oo][Nn]
+[Ss][Ee][Rr][Vv][Ii][Cc][Ee]-[Aa][Cc][Cc][Oo][Uu][Nn][Tt].[Jj][Ss][Oo][Nn]
+[Ss][Ee][Cc][Rr][Ee][Tt][Ss].[Tt][Oo][Mm][Ll]
+*.[Pp][Ee][Mm]
+*.[Kk][Ee][Yy]

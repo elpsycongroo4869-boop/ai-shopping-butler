@@ -1,0 +1,2 @@
+# 参考与许可边界
+本公开实验版基于 LabMem 自研私人购物工作流 V0.2.0 的通用化改写。下列项目仅作为设计研究线索，不宣称集成，也不随包分发其代码、模型、数据或服务：PAHF（https://github.com/facebookresearch/PAHF）、StyleBot Agent（https://github.com/a-kwo/stylebot-agent）、Fashion Skill（https://github.com/googlarz/fashion-skill）、CoShop（https://github.com/irenasaracay/coshop）、Freebie Radar（https://github.com/ZiChuanLan/freebie-radar）、Skincare Products Skill（https://github.com/mochenxin2025-png/skincare-products-skill）。本项目的 MIT 授权仅覆盖 LabMem 有权授权的内容，不授予第三方项目的权利。第三方来源及版权归属未完成独立溯源审计；如后续引入源码，须先核实许可证并保留必要声明。研究思想不等于许可第三方代码。

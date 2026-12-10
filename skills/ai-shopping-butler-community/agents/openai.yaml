@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI 私人买手 · 开源实验版"
+  short_description: "懂你、懂商品，不为成交而推荐"
+  default_prompt: "召唤私人买手"
+policy:
+  allow_implicit_invocation: true
