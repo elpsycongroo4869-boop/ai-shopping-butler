@@ -20,11 +20,11 @@
 
 ## 怎么开始用？
 
-[下载完整发行 ZIP](https://github.com/elpsycongroo4869-boop/ai-shopping-butler/releases/download/v0.3.3/ai-shopping-butler-community-v0.3.3.zip)，按[安装指南](docs/SETUP.md#a0-安装与导入)导入。ChatGPT 需要有上传或创建私有插件的权限。使用上传入口时，直接选完整 ZIP，无需解压。
+[下载完整发行 ZIP](https://github.com/elpsycongroo4869-boop/ai-shopping-butler/releases/download/v0.3.3/ai-shopping-butler-community-v0.3.3.zip)，按[安装指南](docs/SETUP.md#a0-安装与导入)导入。ZIP 可以公开下载。导入取决于你的 ChatGPT 账号或工作区是否提供相应的私有插件权限。使用上传入口时，直接选完整 ZIP，无需解压。
 
 ### 怎么唤醒购物管家
 
-1. 在一个新聊天里选择 **AI 私人买手 · 开源实验版**。这是小笨笨购物管家在 ChatGPT 里的插件显示名。
+1. 切到 **Chat（普通聊天）**，新开一段聊天并选择 **AI 私人买手 · 开源实验版**。这是小笨笨购物管家在 ChatGPT 里的插件显示名。
 2. 发送 **召唤私人买手**。也可以发送 **3030**。如果数字口令没触发，先确认已经选中插件，再试中文召唤语。
 3. 启动后就可以说你想买什么、怎么用、愿意花多少钱。只知道一两项也可以先聊，管家会在需要时追问。
 
@@ -42,7 +42,7 @@
 
 ✅ 表示实际成功，⚠️ 表示失败、只完成一部分或证据不足，➖ 表示未配置、未执行或不适用。未连接个人档案也能以基础模式购物。商品搜索是在有具体购物问题后按需使用的，能否搜索、查到什么，要看当时可用的工具和查询结果。
 
-项目本身无需额外配置 API Key 或服务器，ChatGPT 等运行平台的订阅、额度和工具权限以你的账号为准。
+安装后，在 ChatGPT 的 **Chat（普通聊天）模式**里使用购物管家即可。普通聊天无需开启 Work 或 Codex，也无需购买它们的额外积分。Chat 本身及所用工具仍适用各自的使用规则。用户无需自行部署服务或提供 OpenAI API Key。[OpenAI 插件帮助](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [Work／Codex 积分说明](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans)
 
 ## 可以怎么问？
 
@@ -62,7 +62,7 @@
 
 ## 想长期使用？可以建立自己的消费档案
 
-只想临时比较商品，可以直接用基础模式。想让管家下次还能参考你的购物习惯，可以用 **Google 表格（Google Sheets）** 保存自己的消费档案。
+只想临时比较商品，可以直接用基础模式。想让管家下次还能参考你的购物习惯，可以把 **Google 表格（Google Sheets）** 当作个人档案库。表格存放在你自己的 Google Drive，由你决定授权范围。
 
 1. 下载[空白消费档案模板](templates/consumption-profile-template.xlsx)，上传到自己的 Google Drive，再用 Google 表格打开。也可以用运行平台支持的个人工作簿。
 2. 按[档案配置指南](docs/SETUP.md#b-连接自己的档案可选)连接存储工具，把工作簿链接交给管家，只授权它访问这份档案。你的表可以保持私有。
@@ -72,8 +72,8 @@
 
 ## 当前版本的验证范围
 
-- **已检查**。V0.3.3 发布前，Windows 上的 11 项工程测试全部通过，21 个发行文件与发布提交逐一核对。[工程验证记录](tests/STATIC_RESULTS.md)
-- **仍待验证**。14 项真实行为、九窗口对照，以及新用户安装、手机自动召唤、跨聊天学习和洗护模块的实际表现。[行为验收计划](tests/ACCEPTANCE.md)
+- **已检查**。从 GitHub 匿名下载 ZIP，核对 SHA-256、解压 21 个文件，并在 Windows 上通过 11 项工程测试。[工程验证记录](tests/STATIC_RESULTS.md)
+- **仍待验证**。其他账号导入 V0.3.3 后在 Chat 模式成功唤醒，以及 Google 表格实际读写、手机自动召唤、14 项真实行为与九窗口对照。[行为验收计划](tests/ACCEPTANCE.md)
 - **取决于使用环境**。商品搜索、实时价格、库存、购买链接及档案读写，都依赖当时可用的工具和权限。V0.3.3 处于开发早期，购物决定由你做，付款也由你自己完成。项目按现状提供，更新和技术支持没有固定安排。
 
 ## 项目资料
@@ -81,4 +81,4 @@
 - [安装与设置](docs/SETUP.md) · [版本变更](docs/CHANGELOG.md) · [隐私与权限](docs/PRIVACY.md)
 - [参考项目及权利边界](docs/REFERENCES.md) · [MIT 许可证](LICENSE)
 
-由 LabMem 人机协作团队制作。rexim 发起项目并负责产品方向，小笨笨（ChatGPT）负责产品设计和运行规则，小苏（Gemini）参与独立评审，Codex 负责工程协作，并根据 rexim 的口述整理本页。\n
+由 LabMem 人机协作团队制作。rexim 发起项目并负责产品方向，小笨笨（ChatGPT）负责产品设计和运行规则，小苏（Gemini）参与独立评审，Codex 负责工程协作，并根据 rexim 的口述整理本页。
