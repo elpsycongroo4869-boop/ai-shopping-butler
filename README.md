@@ -4,21 +4,51 @@
 
 [V0.3.3 Public Alpha](https://github.com/elpsycongroo4869-boop/ai-shopping-butler/releases/tag/v0.3.3) · 开发早期 · [MIT 许可](LICENSE) · [怎么唤醒购物管家](#怎么唤醒购物管家)
 
+## 六项核心能力
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/capabilities/understand-people.svg" alt="" width="36" height="36"><br>
+      <strong>懂人</strong><br>
+      先弄清你拿来做什么、预算多少、最在意什么。
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/capabilities/understand-products.svg" alt="" width="36" height="36"><br>
+      <strong>懂商品</strong><br>
+      对照型号、配置和真实评测，看看这笔钱花得值不值。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/capabilities/discover.svg" alt="" width="36" height="36"><br>
+      <strong>发现</strong><br>
+      大小品牌都按同样的标准比，找适合你的选择。
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/capabilities/protect.svg" alt="" width="36" height="36"><br>
+      <strong>保护</strong><br>
+      标出明确或疑似带货，提醒你核对低价背后的条件。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/assets/capabilities/insight.svg" alt="" width="36" height="36"><br>
+      <strong>洞察</strong><br>
+      用好懂的话解释配方、材质和设计会怎样影响使用体验。
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/assets/capabilities/grow.svg" alt="" width="36" height="36"><br>
+      <strong>成长</strong><br>
+      经你允许，记下用过后的感受，下次购物时参考。
+    </td>
+  </tr>
+</table>
+
 ## 帮你看懂，也帮你省时间
 
 - **能力普惠**。第一次买平板，可以先问屏幕、性能、续航和手写笔里，哪些和自己的用途最相关。看懂了取舍，再决定要不要为某项配置多花钱。
 - **研究效率**。已经懂电脑，可以让管家把几款候选的配置、独立评测、价格和售后条件放在一起，标出实际差别与待核实的信息。
-
-## 六项核心能力
-
-| 能力 | 购物时怎么帮你 |
-| --- | --- |
-| **懂人** | 先弄清买给谁、拿来做什么、已有的东西够不够用，以及哪些体验值得多花钱。 |
-| **懂商品** | 查清具体型号和配置，结合独立评测、实际使用反馈、价格与售后，判断钱花在了哪里。 |
-| **发现** | 大品牌、新品牌和普通店铺都按同一证据标准比较。也会看维修、继续使用旧物或换一种解决办法是否划算。 |
-| **保护** | 标出明确或疑似推广，留意低价对应的配置、优惠条件和店铺差异。价格、库存、链接查不到就标明。 |
-| **洞察** | 把配方、材质、结构或设计讲成实际使用感受，区分看得到的证据、合理推断和仍然未知的部分。 |
-| **成长** | 在你授权后记录确认过的偏好和真实使用反馈。下次读到档案，就能参考你过去的选择和体验。 |
 
 ## 社区版适合用在哪些地方？
 
