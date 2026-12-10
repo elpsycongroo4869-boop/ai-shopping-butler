@@ -42,7 +42,7 @@
 
 ✅ 表示实际成功，⚠️ 表示失败、只完成一部分或证据不足，➖ 表示未配置、未执行或不适用。未连接个人档案也能以基础模式购物。商品搜索是在有具体购物问题后按需使用的，能否搜索、查到什么，要看当时可用的工具和查询结果。
 
-安装后，在 ChatGPT 的 **Chat（普通聊天）模式**里使用购物管家即可。普通聊天无需开启 Work 或 Codex，也无需购买它们的额外积分。Chat 本身及所用工具仍适用各自的使用规则。用户无需自行部署服务或提供 OpenAI API Key。[OpenAI 插件帮助](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [Work／Codex 积分说明](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans)
+安装后，在 ChatGPT 的 **Chat（普通聊天）模式**里使用购物管家即可。普通聊天无需开启 Work 或 Codex，也无需购买它们的额外积分。Chat 本身及所用工具仍适用各自的使用规则。[OpenAI 插件帮助](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [Work／Codex 积分说明](https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans)
 
 ## 可以怎么问？
 
@@ -62,11 +62,12 @@
 
 ## 想长期使用？可以建立自己的消费档案
 
-只想临时比较商品，可以直接用基础模式。想让管家下次还能参考你的购物习惯，可以把 **Google 表格（Google Sheets）** 当作个人档案库。表格存放在你自己的 Google Drive，由你决定授权范围。
+消费档案就是一份存在你自己 Google Drive 里的 **Google 表格（Google Sheets）**。只想临时问怎么选，可以直接聊；想让管家下次也能参考你的偏好，再建表。使用 Google 账号的免费存储空间，建这份表无需额外付费。[Google 存储说明](https://support.google.com/drive/answer/6374270?hl=zh-Hans)
 
-1. 下载[空白消费档案模板](templates/consumption-profile-template.xlsx)，上传到自己的 Google Drive，再用 Google 表格打开。也可以用运行平台支持的个人工作簿。
-2. 按[档案配置指南](docs/SETUP.md#b-连接自己的档案可选)连接存储工具，把工作簿链接交给管家，只授权它访问这份档案。你的表可以保持私有。
-3. 你可以从实际用过的东西开始记录。比如哪只鼠标握着顺手、哪款面霜真正适合你、哪些付款或维护成本你不愿再承担。档案默认只读，写入需要你明确授权，由管家写完后再读回来确认。以后换了聊天，实际读取到这份档案后，管家才会用里面的记录继续帮你。
+1. 在 ChatGPT 连接 Google Drive 后，可以直接说：**「请在我的 Google Drive 里，按这个空白模板建一份『我的消费档案』Google 表格。保留八张表和表头，把链接发给我。」** 发送时可附上[空白模板](templates/consumption-profile-template.xlsx)。
+2. 打开链接确认表格建好了，再把链接发给管家，说 **「请读取这份消费档案」**。下次购物也可以发同一个链接。读到后，管家就能参考你确认过的预算取舍、偏好和使用反馈。以后要补记录时，再授权它写入并读回来确认。
+
+能否请 AI 直接建表，取决于 ChatGPT 的 Google Drive 连接是否具备创建权限。如果创建功能不可用，自己把空白模板上传到 Google Drive、用 Google 表格打开，再把链接交给管家即可。有权读取该表时就能继续，表格可以保持私有。[详细设置](docs/SETUP.md#b-连接自己的档案可选) · [Google Drive 连接说明](https://help.openai.com/en/articles/10929079-google-drive-app-and-setup-in-chatgpt)
 
 发行包还附带按需使用的洗护美妆模块，以及从本地 RSS 文件提取购物线索的可选脚本。RSS 用法和 Python 要求见[设置指南](docs/SETUP.md#d-资源雷达与专业能力)。
 
